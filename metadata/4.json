@@ -1,0 +1,12 @@
+{
+  "name": "Panglima Mayu — Manuskrip Arab-Sumbawa",
+  "description": "Manuskrip Arab-Sumbawa — milik pribadi keluarga Panglima Mayu.",
+  "image": "ipfs://<CID>/assets/4.svg",
+  "attributes": [
+    {"trait_type": "Script", "value": "Arab-Sumbawa"},
+    {"trait_type": "Type", "value": "Manuskrip"},
+    {"trait_type": "Edition", "value": "1/1"},
+    {"trait_type": "Language", "value": "Arabic-Sumbawa"}
+  ],
+  "provenance": "Milik pribadi keluarga Panglima Mayu"
+}

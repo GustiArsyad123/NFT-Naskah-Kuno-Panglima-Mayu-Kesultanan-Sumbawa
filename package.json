@@ -1,0 +1,28 @@
+{
+  "name": "panglima-mayu-nft",
+  "version": "1.0.0",
+  "description": "NFT collection for Naskah Kuno Panglima Mayu (placeholder assets + Hardhat scaffold)",
+  "license": "MIT",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy:mumbai": "npx hardhat run --network mumbai scripts/deploy.js",
+    "mint:mumbai": "npx hardhat run --network mumbai scripts/mint.js",
+    "upload:nftstorage": "node scripts/upload-to-nftstorage.js"
+    ,"set:nftkey": "node scripts/set-nftstorage-key.js"
+    ,"test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@openzeppelin/contracts": "^4.9.0",
+    "dotenv": "^16.0.0",
+    "hardhat": "^2.18.0"
+  },
+  "dependencies": {
+    "glob": "^10.2.7",
+    "mime": "^3.0.0",
+    "nft.storage": "^6.0.0",
+    "cross-fetch": "^3.1.5",
+    "undici": "^5.8.0",
+    "form-data": "^4.0.0"
+  }
+}

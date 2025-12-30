@@ -1,0 +1,12 @@
+{
+  "name": "Panglima Mayu — Naskah Cetakan",
+  "description": "Naskah cetakan (printed manuscript) — milik pribadi keluarga Panglima Mayu.",
+  "image": "ipfs://<CID>/assets/5.svg",
+  "attributes": [
+    {"trait_type": "Script", "value": "Cetakan"},
+    {"trait_type": "Type", "value": "Naskah Cetakan"},
+    {"trait_type": "Edition", "value": "1/1"},
+    {"trait_type": "Language", "value": "(various)"}
+  ],
+  "provenance": "Milik pribadi keluarga Panglima Mayu"
+}
